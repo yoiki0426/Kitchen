@@ -1,0 +1,52 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1 &1436373477720274650
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 1436373477720274648}
+  - component: {fileID: 1436373477720274630}
+  m_Layer: 0
+  m_Name: Music
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &1436373477720274648
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1436373477720274650}
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 624.3759, y: 575.9495, z: 15.566772}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_RootOrder: 0
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &1436373477720274630
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1436373477720274650}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: be04f9dac3c46f044a7a939e7d30dd61, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  M_succece: {fileID: 8300000, guid: f2f9d7765344b9c4b95be6e830ec31dc, type: 3}
+  M_fail: {fileID: 8300000, guid: 63e946f12d0d9e946bd75a5d98363185, type: 3}
+  M_TakeFood: {fileID: 8300000, guid: 48cba5c477edf6a4fb5e2dc7d3fe1003, type: 3}
+  M_MakeFood: {fileID: 8300000, guid: 926713a82c8e68b439d24e774077f4ff, type: 3}
+  M_fight: {fileID: 8300000, guid: 7902120fce7875a42a517383985f3a31, type: 3}
+  M_fightfail: {fileID: 8300000, guid: 93d30a537092ab74595588dcaf3d0c6f, type: 3}
